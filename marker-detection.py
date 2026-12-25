@@ -5,7 +5,7 @@ import numpy as np
 
 
 image = Image.open(
-    r"C:\Users\USER\Pictures\Camera Roll\WIN_20261216_15_48_09_Pro.jpeg"
+    r"path/to/your/image.jpeg"
 )
 
 image_array = np.array(image)
